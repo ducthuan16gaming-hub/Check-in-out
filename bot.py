@@ -46,11 +46,11 @@ async def scheduler():
 
     # Không check in Chủ Nhật
     if weekday != 6 and time_str == check_in_time:
-        await channel.send("✅ Check in!")
+        await channel.send("✅ Đến giờ check in! https://intranet.cennext.com/basic/web/index.php?r=timekeep%2Findex")
 
     # Không check out Thứ 2
     if weekday != 0 and time_str == check_out_time:
-        await channel.send("🔻 Check out!")
+        await channel.send("🔻 Đến giờ check out! https://intranet.cennext.com/basic/web/index.php?r=timekeep%2Findex")
 
 # ===== RUN =====
 client.run(TOKEN)
